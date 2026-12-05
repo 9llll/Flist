@@ -2,8 +2,8 @@
   "analysis": {
     "type": "githubReleasesFilesAnalysis",
     "options": {
-      "user": "jianjianai",
-      "repository": "FList",
+      "user": "9llll",
+      "repository": "Flist",
       "authorizationToken": {"$env": "GITHUB_TOKEN"}
     }
   },
